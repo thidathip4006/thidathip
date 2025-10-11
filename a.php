@@ -1,8 +1,8 @@
 <?php
 // Database connection details
-$servername = "127.0.0.1";
+$servername = "localhost";
 $username = "root";
-$password = "";
+$password = "Mbs12345";
 $dbname = "computer_shop";
 
 // Create connection
@@ -131,4 +131,5 @@ $conn->close();
     </script>
 
 </body>
+
 </html>
